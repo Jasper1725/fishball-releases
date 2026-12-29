@@ -527,3 +527,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.0.28 | [fishball-android-preview-1.0.28.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.0/fishball-android-preview-1.0.28.apk) |
 | android | preview | 1.0.27 | [fishball-android-preview-1.0.27.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.0/fishball-android-preview-1.0.27.apk) |
 | android | preview | 1.0.26 | [fishball-android-preview-1.0.26.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.0/fishball-android-preview-1.0.26.apk) |
+
+## 源码与提示词归档
+
+历史源码、架构、提示词、资源包与新增构建见 [HISTORY.md](HISTORY.md)。
