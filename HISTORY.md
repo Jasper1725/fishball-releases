@@ -110,3 +110,11 @@
 | application | [fishball-android-preview-1.7.52-server-101561e31880.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.52-server-101561e31880.apk) | 10830016 |
 
 | prompt | [local-prompt-history-20261026.zip](https://github.com/Jasper1725/fishball-releases/releases/download/prompt-history/local-prompt-history-20261026.zip) | 8660 |
+
+| application | [fishball-android-preview-1.7.61.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.61.apk) | 10863031 |
+| application | [fishball-android-preview-1.7.62.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.62.apk) | 10863031 |
+| application | [fishball-android-preview-1.7.63.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.63.apk) | 10863031 |
+| application | [fishball-android-preview-1.7.64.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.64.apk) | 10867127 |
+| application | [fishball-android-preview-1.7.65.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.65.apk) | 10867127 |
+| application | [fishball-android-preview-1.7.67.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.67.apk) | 10867127 |
+| application | [fishball-android-preview-1.7.68.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.68.apk) | 10867127 |
