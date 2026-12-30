@@ -1656,6 +1656,19 @@
       "asset_id": 967112912,
       "github_digest": "sha256:101561e31880aa4d2104f7377f74739c283fbeb8f9e5c0cd78fce35d421e2a6b",
       "github_size": 10830016
+    },
+    {
+      "file": "local-prompt-history-20261026.zip",
+      "bytes": 8660,
+      "sha256": "45393702218f7c393000e7bbd08e24cddf162a23d2d42b0141ed81ee94cbbd2e",
+      "tag": "prompt-history",
+      "kind": "prompt",
+      "notes": "原先按日期保存的历史提示词副本；未读取或修改当前系统提示词文件。",
+      "sanitized": false,
+      "asset_id": 968293529,
+      "download_url": "https://github.com/Jasper1725/fishball-releases/releases/download/prompt-history/local-prompt-history-20261026.zip",
+      "github_digest": "sha256:45393702218f7c393000e7bbd08e24cddf162a23d2d42b0141ed81ee94cbbd2e",
+      "github_size": 8660
     }
   ],
   "server_historical_files": [
