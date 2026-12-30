@@ -108,3 +108,5 @@
 | application | [fishball-android-preview-1.7.59-server-420108b520a2.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.59-server-420108b520a2.apk) | 10858935 |
 | application | [fishball-android-preview-1.7.34-server-e45ae1461ee3.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.34-server-e45ae1461ee3.apk) | 10805168 |
 | application | [fishball-android-preview-1.7.52-server-101561e31880.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.52-server-101561e31880.apk) | 10830016 |
+
+| prompt | [local-prompt-history-20261026.zip](https://github.com/Jasper1725/fishball-releases/releases/download/prompt-history/local-prompt-history-20261026.zip) | 8660 |
