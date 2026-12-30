@@ -1,33 +1,36 @@
 # 鱼丸历史版本
 
-已归档 494 个产物，按平台、通道及版本系列分类。
+已归档 554 个安装包及构建产物，另有 35 份源码、历史提示词和资源归档附件。
 
-Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能直接安装。历史包依赖当前服务器，未逐版进行真机兼容性验证。
+Android 体验版与正式版分开；Windows 保留已有发布产物；鸿蒙只提供既有未签名构建，不能直接安装。版本来自实际文件，不把文件时间当作正式发布日期。
 
-每个附件已核对 GitHub 返回的 SHA-256 和字节数。完整校验值见 [catalog.json](catalog.json)。
+历史源码、架构、提示词及在线资源包：[HISTORY.md](HISTORY.md)。历史配置中的凭据和私人资料已脱敏；当前运行文件与当前提示词不参与服务器备份清理。
 
-文件仅证明已有构建产物，不把文件时间当成正式发布日期。
+各附件已核对 GitHub SHA-256 与字节数。部分同版本号构建具有不同摘要，按文件名中的摘要后缀区分，未覆盖旧包。历史兼容性未逐版真机验证。
 
-| 平台 / 通道 / 版本系列 | 文件数 | 下载 |
+安装包校验：[catalog.json](catalog.json) · [catalog.csv](catalog.csv)。源码与提示词逐文件清单：[history-catalog.json](history-catalog.json)。
+
+| 平台 / 通道 / 系列 | 文件数 | 下载 |
 |---|---:|---|
-| android-preview-1.0 | 71 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.0) |
-| android-preview-1.1 | 3 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.1) |
-| android-preview-1.2 | 5 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.2) |
-| android-preview-1.3 | 118 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.3) |
-| android-preview-1.4 | 63 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.4) |
-| android-preview-1.5 | 59 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.5) |
-| android-preview-1.6 | 28 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.6) |
-| android-preview-1.7 | 48 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.7) |
-| android-stable-1.0 | 38 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.0) |
-| android-stable-1.3 | 5 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.3) |
-| android-stable-1.4 | 3 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.4) |
-| android-stable-1.5 | 1 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.5) |
-| android-stable-1.6 | 5 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.6) |
-| android-stable-1.7 | 3 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.7) |
-| harmony-unsigned-1.0 | 5 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/harmony-unsigned-1.0) |
-| windows-preview-0.1 | 1 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/windows-preview-0.1) |
-| windows-preview-0.2 | 4 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/windows-preview-0.2) |
-| windows-preview-0.3 | 34 | [版本附件](https://github.com/Jasper1725/fishball-releases/releases/tag/windows-preview-0.3) |
+| android-preview-1.0 | 71 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.0) |
+| android-preview-1.1 | 3 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.1) |
+| android-preview-1.2 | 5 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.2) |
+| android-preview-1.3 | 118 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.3) |
+| android-preview-1.4 | 63 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.4) |
+| android-preview-1.5 | 59 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.5) |
+| android-preview-1.6 | 28 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.6) |
+| android-preview-1.7 | 60 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-preview-1.7) |
+| android-server-history | 48 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-server-history) |
+| android-stable-1.0 | 38 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.0) |
+| android-stable-1.3 | 5 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.3) |
+| android-stable-1.4 | 3 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.4) |
+| android-stable-1.5 | 1 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.5) |
+| android-stable-1.6 | 5 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.6) |
+| android-stable-1.7 | 3 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/android-stable-1.7) |
+| harmony-unsigned-1.0 | 5 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/harmony-unsigned-1.0) |
+| windows-preview-0.1 | 1 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/windows-preview-0.1) |
+| windows-preview-0.2 | 4 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/windows-preview-0.2) |
+| windows-preview-0.3 | 34 | [附件](https://github.com/Jasper1725/fishball-releases/releases/tag/windows-preview-0.3) |
 
 ## 各版本下载
 
@@ -132,6 +135,21 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | stable | 1.0.6 | [fishball-android-1.0.6.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-stable-1.0/fishball-android-1.0.6.apk) |
 | android | stable | 1.0.5 | [fishball-android-1.0.5.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-stable-1.0/fishball-android-1.0.5.apk) |
 | android | stable | 1.0.4 | [fishball-android-1.0.4.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-stable-1.0/fishball-android-1.0.4.apk) |
+| android | preview | 1.7.60 | [fishball-android-preview-1.7.60.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.60.apk) |
+| android | preview | 1.7.59 | [fishball-android-preview-1.7.59.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.59.apk) |
+| android | preview | 1.7.59 | [fishball-android-preview-1.7.59-server-420108b520a2.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.59-server-420108b520a2.apk) |
+| android | preview | 1.7.58 | [fishball-android-preview-1.7.58.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.58.apk) |
+| android | preview | 1.7.57 | [fishball-android-preview-1.7.57.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.57.apk) |
+| android | preview | 1.7.56 | [fishball-android-preview-1.7.56.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.56.apk) |
+| android | preview | 1.7.56 | [fishball-android-preview-1.7.56-server-c0e3460f2017.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.56-server-c0e3460f2017.apk) |
+| android | preview | 1.7.55 | [fishball-android-preview-1.7.55.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.55.apk) |
+| android | preview | 1.7.54 | [fishball-android-preview-1.7.54.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.54.apk) |
+| android | preview | 1.7.53 | [fishball-android-preview-1.7.53.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.53.apk) |
+| android | preview | 1.7.52 | [fishball-android-preview-1.7.52.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.52.apk) |
+| android | preview | 1.7.52 | [fishball-android-preview-1.7.52-server-101561e31880.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.52-server-101561e31880.apk) |
+| android | preview | 1.7.51 | [fishball-android-preview-1.7.51.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.51.apk) |
+| android | preview | 1.7.50 | [fishball-android-preview-1.7.50.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.50.apk) |
+| android | preview | 1.7.49 | [fishball-android-preview-1.7.49.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.49.apk) |
 | android | preview | 1.7.48 | [fishball-android-preview-1.7.48.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.48.apk) |
 | android | preview | 1.7.47 | [fishball-android-preview-1.7.47.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.47.apk) |
 | android | preview | 1.7.46 | [fishball-android-preview-1.7.46.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.46.apk) |
@@ -147,6 +165,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.7.36 | [fishball-android-preview-1.7.36.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.36.apk) |
 | android | preview | 1.7.35 | [fishball-android-preview-1.7.35.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.35.apk) |
 | android | preview | 1.7.34 | [fishball-android-preview-1.7.34.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.34.apk) |
+| android | preview | 1.7.34 | [fishball-android-preview-1.7.34-server-e45ae1461ee3.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.34-server-e45ae1461ee3.apk) |
 | android | preview | 1.7.33 | [fishball-android-preview-1.7.33.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.33.apk) |
 | android | preview | 1.7.32 | [fishball-android-preview-1.7.32.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.32.apk) |
 | android | preview | 1.7.31 | [fishball-android-preview-1.7.31.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.31.apk) |
@@ -166,6 +185,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.7.17 | [fishball-android-preview-1.7.17.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.17.apk) |
 | android | preview | 1.7.16 | [fishball-android-preview-1.7.16.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.16.apk) |
 | android | preview | 1.7.15 | [fishball-android-preview-1.7.15.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.15.apk) |
+| android | preview | 1.7.15 | [fishball-android-preview-1.7.15-server-840418b7b56a.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.7.15-server-840418b7b56a.apk) |
 | android | preview | 1.7.14 | [fishball-android-preview-1.7.14.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.14.apk) |
 | android | preview | 1.7.13 | [fishball-android-preview-1.7.13.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.13.apk) |
 | android | preview | 1.7.12 | [fishball-android-preview-1.7.12.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.7/fishball-android-preview-1.7.12.apk) |
@@ -197,6 +217,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.6.14 | [fishball-android-preview-1.6.14.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.6/fishball-android-preview-1.6.14.apk) |
 | android | preview | 1.6.13 | [fishball-android-preview-1.6.13.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.6/fishball-android-preview-1.6.13.apk) |
 | android | preview | 1.6.12 | [fishball-android-preview-1.6.12.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.6/fishball-android-preview-1.6.12.apk) |
+| android | preview | 1.6.12 | [fishball-android-preview-1.6.12-server-abf3e96bd68f.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.6.12-server-abf3e96bd68f.apk) |
 | android | preview | 1.6.11 | [fishball-android-preview-1.6.11.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.6/fishball-android-preview-1.6.11.apk) |
 | android | preview | 1.6.10 | [fishball-android-preview-1.6.10.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.6/fishball-android-preview-1.6.10.apk) |
 | android | preview | 1.6.9 | [fishball-android-preview-1.6.9.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.6/fishball-android-preview-1.6.9.apk) |
@@ -215,6 +236,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.5.55 | [fishball-android-preview-1.5.55.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.55.apk) |
 | android | preview | 1.5.54 | [fishball-android-preview-1.5.54.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.54.apk) |
 | android | preview | 1.5.53 | [fishball-android-preview-1.5.53.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.53.apk) |
+| android | preview | 1.5.53 | [fishball-android-preview-1.5.53-server-728f0e3f2d9d.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.5.53-server-728f0e3f2d9d.apk) |
 | android | preview | 1.5.52 | [fishball-android-preview-1.5.52.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.52.apk) |
 | android | preview | 1.5.51 | [fishball-android-preview-1.5.51.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.51.apk) |
 | android | preview | 1.5.50 | [fishball-android-preview-1.5.50.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.50.apk) |
@@ -232,6 +254,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.5.38 | [fishball-android-preview-1.5.38.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.38.apk) |
 | android | preview | 1.5.37 | [fishball-android-preview-1.5.37.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.37.apk) |
 | android | preview | 1.5.36 | [fishball-android-preview-1.5.36.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.36.apk) |
+| android | preview | 1.5.36 | [fishball-android-preview-1.5.36-server-80a00fdf0725.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.5.36-server-80a00fdf0725.apk) |
 | android | preview | 1.5.35 | [fishball-android-preview-1.5.35.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.35.apk) |
 | android | preview | 1.5.34 | [fishball-android-preview-1.5.34.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.34.apk) |
 | android | preview | 1.5.33 | [fishball-android-preview-1.5.33.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.33.apk) |
@@ -239,6 +262,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.5.31 | [fishball-android-preview-1.5.31.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.31.apk) |
 | android | preview | 1.5.30 | [fishball-android-preview-1.5.30.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.30.apk) |
 | android | preview | 1.5.29 | [fishball-android-preview-1.5.29.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.29.apk) |
+| android | preview | 1.5.29 | [fishball-android-preview-1.5.29-server-130c6c53567d.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.5.29-server-130c6c53567d.apk) |
 | android | preview | 1.5.28 | [fishball-android-preview-1.5.28.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.28.apk) |
 | android | preview | 1.5.27 | [fishball-android-preview-1.5.27.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.27.apk) |
 | android | preview | 1.5.26 | [fishball-android-preview-1.5.26.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.5/fishball-android-preview-1.5.26.apk) |
@@ -273,6 +297,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.4.60 | [fishball-android-preview-1.4.60.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.60.apk) |
 | android | preview | 1.4.59 | [fishball-android-preview-1.4.59.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.59.apk) |
 | android | preview | 1.4.58 | [fishball-android-preview-1.4.58.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.58.apk) |
+| android | preview | 1.4.58 | [fishball-android-preview-1.4.58-server-35d0cc1e40fe.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.58-server-35d0cc1e40fe.apk) |
 | android | preview | 1.4.57 | [fishball-android-preview-1.4.57.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.57.apk) |
 | android | preview | 1.4.56 | [fishball-android-preview-1.4.56.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.56.apk) |
 | android | preview | 1.4.55 | [fishball-android-preview-1.4.55.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.55.apk) |
@@ -293,14 +318,20 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.4.40 | [fishball-android-preview-1.4.40.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.40.apk) |
 | android | preview | 1.4.39 | [fishball-android-preview-1.4.39.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.39.apk) |
 | android | preview | 1.4.38 | [fishball-android-preview-1.4.38.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.38.apk) |
+| android | preview | 1.4.38 | [fishball-android-preview-1.4.38-server-806b21b6a374.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.38-server-806b21b6a374.apk) |
 | android | preview | 1.4.37 | [fishball-android-preview-1.4.37.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.37.apk) |
+| android | preview | 1.4.37 | [fishball-android-preview-1.4.37-server-e7fea6b4e67b.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.37-server-e7fea6b4e67b.apk) |
 | android | preview | 1.4.36 | [fishball-android-preview-1.4.36.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.36.apk) |
 | android | preview | 1.4.35 | [fishball-android-preview-1.4.35.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.35.apk) |
+| android | preview | 1.4.35 | [fishball-android-preview-1.4.35-server-03f7f8463af0.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.35-server-03f7f8463af0.apk) |
 | android | preview | 1.4.34 | [fishball-android-preview-1.4.34.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.34.apk) |
+| android | preview | 1.4.34 | [fishball-android-preview-1.4.34-server-065571556717.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.34-server-065571556717.apk) |
 | android | preview | 1.4.33 | [fishball-android-preview-1.4.33.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.33.apk) |
 | android | preview | 1.4.32 | [fishball-android-preview-1.4.32.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.32.apk) |
 | android | preview | 1.4.31 | [fishball-android-preview-1.4.31.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.31.apk) |
+| android | preview | 1.4.31 | [fishball-android-preview-1.4.31-server-50e7d7a30341.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.31-server-50e7d7a30341.apk) |
 | android | preview | 1.4.30 | [fishball-android-preview-1.4.30.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.30.apk) |
+| android | preview | 1.4.30 | [fishball-android-preview-1.4.30-server-ce725bf7461c.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.30-server-ce725bf7461c.apk) |
 | android | preview | 1.4.29 | [fishball-android-preview-1.4.29.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.29.apk) |
 | android | preview | 1.4.28 | [fishball-android-preview-1.4.28.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.28.apk) |
 | android | preview | 1.4.27 | [fishball-android-preview-1.4.27.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.27.apk) |
@@ -310,6 +341,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.4.23 | [fishball-android-preview-1.4.23.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.23.apk) |
 | android | preview | 1.4.22 | [fishball-android-preview-1.4.22.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.22.apk) |
 | android | preview | 1.4.21 | [fishball-android-preview-1.4.21.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.21.apk) |
+| android | preview | 1.4.21 | [fishball-android-preview-1.4.21-server-f74bcf5fe17e.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.21-server-f74bcf5fe17e.apk) |
 | android | preview | 1.4.20 | [fishball-android-preview-1.4.20.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.20.apk) |
 | android | preview | 1.4.19 | [fishball-android-preview-1.4.19.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.19.apk) |
 | android | preview | 1.4.18 | [fishball-android-preview-1.4.18.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.18.apk) |
@@ -320,62 +352,85 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.4.13 | [fishball-android-preview-1.4.13.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.13.apk) |
 | android | preview | 1.4.12 | [fishball-android-preview-1.4.12.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.12.apk) |
 | android | preview | 1.4.11 | [fishball-android-preview-1.4.11.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.11.apk) |
+| android | preview | 1.4.11 | [fishball-android-preview-1.4.11-server-22a19598c812.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.11-server-22a19598c812.apk) |
 | android | preview | 1.4.10 | [fishball-android-preview-1.4.10.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.10.apk) |
+| android | preview | 1.4.10 | [fishball-android-preview-1.4.10-server-c26e105d2866.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.10-server-c26e105d2866.apk) |
 | android | preview | 1.4.9 | [fishball-android-preview-1.4.9.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.9.apk) |
 | android | preview | 1.4.8 | [fishball-android-preview-1.4.8.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.8.apk) |
 | android | preview | 1.4.7 | [fishball-android-preview-1.4.7.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.7.apk) |
 | android | preview | 1.4.6 | [fishball-android-preview-1.4.6.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.6.apk) |
 | android | preview | 1.4.5 | [fishball-android-preview-1.4.5.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.5.apk) |
+| android | preview | 1.4.5 | [fishball-android-preview-1.4.5-server-362a2a1e4282.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.5-server-362a2a1e4282.apk) |
 | android | preview | 1.4.4 | [fishball-android-preview-1.4.4.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.4.apk) |
+| android | preview | 1.4.4 | [fishball-android-preview-1.4.4-server-4246f8245d4b.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.4-server-4246f8245d4b.apk) |
 | android | preview | 1.4.3 | [fishball-android-preview-1.4.3.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.3.apk) |
+| android | preview | 1.4.3 | [fishball-android-preview-1.4.3-server-ab0a7eab7b5a.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.3-server-ab0a7eab7b5a.apk) |
 | android | preview | 1.4.2 | [fishball-android-preview-1.4.2.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.2.apk) |
+| android | preview | 1.4.2 | [fishball-android-preview-1.4.2-server-752613e1a63f.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.4.2-server-752613e1a63f.apk) |
 | android | preview | 1.4.1 | [fishball-android-preview-1.4.1.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.4/fishball-android-preview-1.4.1.apk) |
 | android | preview | 1.3.120 | [fishball-android-preview-1.3.120.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.120.apk) |
 | android | preview | 1.3.119 | [fishball-android-preview-1.3.119.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.119.apk) |
 | android | preview | 1.3.118 | [fishball-android-preview-1.3.118.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.118.apk) |
 | android | preview | 1.3.117 | [fishball-android-preview-1.3.117.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.117.apk) |
 | android | preview | 1.3.116 | [fishball-android-preview-1.3.116.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.116.apk) |
+| android | preview | 1.3.116 | [fishball-android-preview-1.3.116-server-1cccc4d7e9f7.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.116-server-1cccc4d7e9f7.apk) |
 | android | preview | 1.3.115 | [fishball-android-preview-1.3.115.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.115.apk) |
 | android | preview | 1.3.114 | [fishball-android-preview-1.3.114.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.114.apk) |
+| android | preview | 1.3.114 | [fishball-android-preview-1.3.114-server-99043db3b0e2.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.114-server-99043db3b0e2.apk) |
 | android | preview | 1.3.113 | [fishball-android-preview-1.3.113.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.113.apk) |
 | android | preview | 1.3.112 | [fishball-android-preview-1.3.112.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.112.apk) |
 | android | preview | 1.3.111 | [fishball-android-preview-1.3.111.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.111.apk) |
+| android | preview | 1.3.111 | [fishball-android-preview-1.3.111-server-e48146f6888f.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.111-server-e48146f6888f.apk) |
 | android | preview | 1.3.110 | [fishball-android-preview-1.3.110.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.110.apk) |
+| android | preview | 1.3.110 | [fishball-android-preview-1.3.110-server-782aa1f954b4.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.110-server-782aa1f954b4.apk) |
 | android | preview | 1.3.109 | [fishball-android-preview-1.3.109.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.109.apk) |
 | android | preview | 1.3.108 | [fishball-android-preview-1.3.108.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.108.apk) |
 | android | preview | 1.3.107 | [fishball-android-preview-1.3.107.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.107.apk) |
+| android | preview | 1.3.107 | [fishball-android-preview-1.3.107-server-5a0de2706c1a.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.107-server-5a0de2706c1a.apk) |
 | android | preview | 1.3.106 | [fishball-android-preview-1.3.106.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.106.apk) |
 | android | preview | 1.3.105 | [fishball-android-preview-1.3.105.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.105.apk) |
 | android | preview | 1.3.104 | [fishball-android-preview-1.3.104.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.104.apk) |
 | android | preview | 1.3.103 | [fishball-android-preview-1.3.103.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.103.apk) |
+| android | preview | 1.3.103 | [fishball-android-preview-1.3.103-server-2a60a20c0385.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.103-server-2a60a20c0385.apk) |
 | android | preview | 1.3.102 | [fishball-android-preview-1.3.102.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.102.apk) |
 | android | preview | 1.3.101 | [fishball-android-preview-1.3.101.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.101.apk) |
 | android | preview | 1.3.100 | [fishball-android-preview-1.3.100.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.100.apk) |
 | android | preview | 1.3.99 | [fishball-android-preview-1.3.99.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.99.apk) |
+| android | preview | 1.3.99 | [fishball-android-preview-1.3.99-server-8fed9e208161.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.99-server-8fed9e208161.apk) |
 | android | preview | 1.3.98 | [fishball-android-preview-1.3.98.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.98.apk) |
 | android | preview | 1.3.97 | [fishball-android-preview-1.3.97.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.97.apk) |
 | android | preview | 1.3.96 | [fishball-android-preview-1.3.96.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.96.apk) |
 | android | preview | 1.3.95 | [fishball-android-preview-1.3.95.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.95.apk) |
 | android | preview | 1.3.94 | [fishball-android-preview-1.3.94.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.94.apk) |
 | android | preview | 1.3.93 | [fishball-android-preview-1.3.93.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.93.apk) |
+| android | preview | 1.3.93 | [fishball-android-preview-1.3.93-server-a699ec16517a.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.93-server-a699ec16517a.apk) |
 | android | preview | 1.3.92 | [fishball-android-preview-1.3.92.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.92.apk) |
 | android | preview | 1.3.91 | [fishball-android-preview-1.3.91.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.91.apk) |
+| android | preview | 1.3.91 | [fishball-android-preview-1.3.91-server-bccc68f4602d.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.91-server-bccc68f4602d.apk) |
 | android | preview | 1.3.90 | [fishball-android-preview-1.3.90.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.90.apk) |
 | android | preview | 1.3.89 | [fishball-android-preview-1.3.89.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.89.apk) |
 | android | preview | 1.3.88 | [fishball-android-preview-1.3.88.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.88.apk) |
 | android | preview | 1.3.87 | [fishball-android-preview-1.3.87.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.87.apk) |
 | android | preview | 1.3.86 | [fishball-android-preview-1.3.86.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.86.apk) |
+| android | preview | 1.3.86 | [fishball-android-preview-1.3.86-server-a81f11ea620a.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.86-server-a81f11ea620a.apk) |
 | android | preview | 1.3.84 | [fishball-android-preview-1.3.84.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.84.apk) |
 | android | preview | 1.3.83 | [fishball-android-preview-1.3.83.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.83.apk) |
 | android | preview | 1.3.82 | [fishball-android-preview-1.3.82.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.82.apk) |
+| android | preview | 1.3.82 | [fishball-android-preview-1.3.82-server-5cc65c23e89b.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.82-server-5cc65c23e89b.apk) |
 | android | preview | 1.3.81 | [fishball-android-preview-1.3.81.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.81.apk) |
+| android | preview | 1.3.81 | [fishball-android-preview-1.3.81-server-8e57b38dbc07.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.81-server-8e57b38dbc07.apk) |
 | android | preview | 1.3.80 | [fishball-android-preview-1.3.80.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.80.apk) |
+| android | preview | 1.3.80 | [fishball-android-preview-1.3.80-server-4d6ae23d801f.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.80-server-4d6ae23d801f.apk) |
 | android | preview | 1.3.79 | [fishball-android-preview-1.3.79.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.79.apk) |
+| android | preview | 1.3.79 | [fishball-android-preview-1.3.79-server-11c596f2acfa.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.79-server-11c596f2acfa.apk) |
 | android | preview | 1.3.78 | [fishball-android-preview-1.3.78.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.78.apk) |
+| android | preview | 1.3.78 | [fishball-android-preview-1.3.78-server-1250f1484b28.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.78-server-1250f1484b28.apk) |
 | android | preview | 1.3.77 | [fishball-android-preview-1.3.77.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.77.apk) |
+| android | preview | 1.3.77 | [fishball-android-preview-1.3.77-server-0faebeb92525.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.77-server-0faebeb92525.apk) |
 | android | preview | 1.3.76 | [fishball-android-preview-1.3.76.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.76.apk) |
 | android | preview | 1.3.75 | [fishball-android-preview-1.3.75.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.75.apk) |
 | android | preview | 1.3.74 | [fishball-android-preview-1.3.74.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.74.apk) |
+| android | preview | 1.3.74 | [fishball-android-preview-1.3.74-server-85ba06424840.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.74-server-85ba06424840.apk) |
 | android | preview | 1.3.73 | [fishball-android-preview-1.3.73.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.73.apk) |
 | android | preview | 1.3.72 | [fishball-android-preview-1.3.72.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.72.apk) |
 | android | preview | 1.3.71 | [fishball-android-preview-1.3.71.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.71.apk) |
@@ -406,7 +461,9 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.3.44 | [fishball-android-preview-1.3.44.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.44.apk) |
 | android | preview | 1.3.43 | [fishball-android-preview-1.3.43.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.43.apk) |
 | android | preview | 1.3.42 | [fishball-android-preview-1.3.42.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.42.apk) |
+| android | preview | 1.3.42 | [fishball-android-preview-1.3.42-server-93b4e1bb0b4e.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.42-server-93b4e1bb0b4e.apk) |
 | android | preview | 1.3.41 | [fishball-android-preview-1.3.41.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.41.apk) |
+| android | preview | 1.3.41 | [fishball-android-preview-1.3.41-server-7f9d777c4c50.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.41-server-7f9d777c4c50.apk) |
 | android | preview | 1.3.40 | [fishball-android-preview-1.3.40.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.40.apk) |
 | android | preview | 1.3.39 | [fishball-android-preview-1.3.39.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.39.apk) |
 | android | preview | 1.3.38 | [fishball-android-preview-1.3.38.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.38.apk) |
@@ -420,7 +477,9 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.3.30 | [fishball-android-preview-1.3.30.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.30.apk) |
 | android | preview | 1.3.29 | [fishball-android-preview-1.3.29.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.29.apk) |
 | android | preview | 1.3.28 | [fishball-android-preview-1.3.28.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.28.apk) |
+| android | preview | 1.3.28 | [fishball-android-preview-1.3.28-server-ad59522e90ca.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.28-server-ad59522e90ca.apk) |
 | android | preview | 1.3.27 | [fishball-android-preview-1.3.27.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.27.apk) |
+| android | preview | 1.3.27 | [fishball-android-preview-1.3.27-server-43344f1b7716.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.27-server-43344f1b7716.apk) |
 | android | preview | 1.3.26 | [fishball-android-preview-1.3.26.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.26.apk) |
 | android | preview | 1.3.25 | [fishball-android-preview-1.3.25.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.25.apk) |
 | android | preview | 1.3.24 | [fishball-android-preview-1.3.24.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.24.apk) |
@@ -433,6 +492,7 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.3.17 | [fishball-android-preview-1.3.17.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.17.apk) |
 | android | preview | 1.3.16 | [fishball-android-preview-1.3.16.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.16.apk) |
 | android | preview | 1.3.15 | [fishball-android-preview-1.3.15.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.15.apk) |
+| android | preview | 1.3.15 | [fishball-android-preview-1.3.15-server-c6760e1cec00.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.15-server-c6760e1cec00.apk) |
 | android | preview | 1.3.14 | [fishball-android-preview-1.3.14.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.14.apk) |
 | android | preview | 1.3.13 | [fishball-android-preview-1.3.13.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.13.apk) |
 | android | preview | 1.3.12 | [fishball-android-preview-1.3.12.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.12.apk) |
@@ -448,12 +508,15 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.3.2 | [fishball-android-preview-1.3.2.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.2.apk) |
 | android | preview | 1.3.1 | [fishball-android-preview-1.3.1.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.1.apk) |
 | android | preview | 1.3.0 | [fishball-android-preview-1.3.0.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.3/fishball-android-preview-1.3.0.apk) |
+| android | preview | 1.3.0 | [fishball-android-preview-1.3.0-server-26aff4cda834.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.3.0-server-26aff4cda834.apk) |
 | android | preview | 1.2.4 | [fishball-android-preview-1.2.4.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.2/fishball-android-preview-1.2.4.apk) |
 | android | preview | 1.2.3 | [fishball-android-preview-1.2.3.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.2/fishball-android-preview-1.2.3.apk) |
 | android | preview | 1.2.2 | [fishball-android-preview-1.2.2.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.2/fishball-android-preview-1.2.2.apk) |
+| android | preview | 1.2.2 | [fishball-android-preview-1.2.2-server-1328c6e4cc63.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.2.2-server-1328c6e4cc63.apk) |
 | android | preview | 1.2.1 | [fishball-android-preview-1.2.1.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.2/fishball-android-preview-1.2.1.apk) |
 | android | preview | 1.2.0 | [fishball-android-preview-1.2.0.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.2/fishball-android-preview-1.2.0.apk) |
 | android | preview | 1.1.2 | [fishball-android-preview-1.1.2.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.1/fishball-android-preview-1.1.2.apk) |
+| android | preview | 1.1.2 | [fishball-android-preview-1.1.2-server-f8ec331f9ed4.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-server-history/fishball-android-preview-1.1.2-server-f8ec331f9ed4.apk) |
 | android | preview | 1.1.1 | [fishball-android-preview-1.1.1.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.1/fishball-android-preview-1.1.1.apk) |
 | android | preview | 1.1.0 | [fishball-android-preview-1.1.0.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.1/fishball-android-preview-1.1.0.apk) |
 | android | preview | 1.0.96 | [fishball-android-preview-1.0.96.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.0/fishball-android-preview-1.0.96.apk) |
@@ -527,7 +590,3 @@ Android 体验版和正式版分开；鸿蒙只提供未签名构建包，不能
 | android | preview | 1.0.28 | [fishball-android-preview-1.0.28.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.0/fishball-android-preview-1.0.28.apk) |
 | android | preview | 1.0.27 | [fishball-android-preview-1.0.27.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.0/fishball-android-preview-1.0.27.apk) |
 | android | preview | 1.0.26 | [fishball-android-preview-1.0.26.apk](https://github.com/Jasper1725/fishball-releases/releases/download/android-preview-1.0/fishball-android-preview-1.0.26.apk) |
-
-## 源码与提示词归档
-
-历史源码、架构、提示词、资源包与新增构建见 [HISTORY.md](HISTORY.md)。
